@@ -1,73 +1,79 @@
-# React + TypeScript + Vite
+🇮🇹 [Italian Version](README.it.md)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+# 🎵 SoundAtlas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+SoundAtlas is a web application built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS** that allows users to search for music artists and albums using TheAudioDB API.  
+The interface is modern, responsive, and designed to provide a smooth and fast user experience.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Live Demo
 
-## Expanding the ESLint configuration
+👉 **Try the live app here:**  
+https://sound-atlas-pi.vercel.app
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ✨ Features
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- 🔍 Real-time search for artists and albums  
+- 🎨 Modern UI built with Tailwind CSS and fully responsive layout  
+- ⚡️ Powered by React + Vite for high performance  
+- 📦 TypeScript for strong typing and safer code  
+- 🌐 API requests handled with Axios  
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🧱 Tech Stack
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- React  
+- TypeScript  
+- Vite  
+- Tailwind CSS  
+- Axios  
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+## 📂 Project Structure
+
+src/
+├── pages/
+│ └── home/ → Main page with search and results
+├── components/
+│ ├── ArtistCard/ → Artist UI component
+│ └── AlbumCard/ → Album UI component
+├── models/ → API request functions
+├── types/ → Shared TypeScript types
+
+---
+
+## 🌐 API
+
+Data is fetched using the public API from TheAudioDB.
+
+---
+
+## 🎨 UI Overview
+
+- Responsive layout built solely with Tailwind CSS
+- Navigation bar with search input  
+- Dynamic grid for artists and albums  
+- Conditional messages when no results are found  
+
+---
+
+## 🔮 Future Improvements
+
+- Full Dark/Light mode toggle, in this version the theme is set by the system preference
+- Artist detail page  
+- Album detail page  
+- Favorites system  
+- Loading spinner during API requests  
+
+---
+
+
+## 📜 License
+
+MIT
